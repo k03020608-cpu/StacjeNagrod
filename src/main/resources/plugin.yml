@@ -1,0 +1,16 @@
+name: StacjeNagrod
+version: '1.0.0'
+main: pl.stacje.StacjePlugin
+api-version: '26.2'
+description: Bloki z nagrodami - odbierasz za wymagane przedmioty, raz na gracza
+
+commands:
+  stacja:
+    description: Zarzadzanie stacjami nagrod
+    usage: /stacja <stworz|usun|przenies|lista|info|nagroda|wymagaj|usunwymog|zuzywaj|tryb|tytul|reset|przeladuj>
+    permission: stacje.admin
+
+permissions:
+  stacje.admin:
+    description: Zarzadzanie stacjami nagrod (odbieranie NIE wymaga zadnych uprawnien)
+    default: op
