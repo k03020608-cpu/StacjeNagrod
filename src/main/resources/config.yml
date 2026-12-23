@@ -1,0 +1,16 @@
+# Wysokosc (w blokach nad gorna krawedzia bloku) wiszacego przedmiotu
+item-height: 1.2
+# Wysokosc tekstu (hologramu) nad blokiem
+text-height: 2.3
+# Wielkosc wiszacego przedmiotu
+item-scale: 1.5
+# Tryb wyswietlania: GROUND, FIXED, GUI, HEAD, THIRDPERSON_RIGHTHAND
+item-display-mode: GROUND
+# Obracanie przedmiotu
+rotate: true
+rotation-step-degrees: 45
+rotation-interval-ticks: 20
+# Co ile tickow sprawdzac czy hologramy istnieja
+heal-interval-ticks: 100
+# Czy ogłaszać na czacie, kto odebrał nagrodę (true/false)
+ogloszenie-na-czacie: true
